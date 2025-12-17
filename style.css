@@ -1,0 +1,21 @@
+body{
+    font-family: arial,sans-serif;
+    margin: 20px;
+
+}
+h1{
+    color:#333;
+
+}
+#taskinut{
+    padding:5px;
+    width:20px;
+}
+#addtaskbnt{
+    padding:5px 10px;
+    margin-left:5px;
+
+}
+#tasklist li{
+    margin: 5px 0;
+}
